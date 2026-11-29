@@ -43,7 +43,7 @@ HTML, CSS dan JavaScript biasa, tiada framework. GitHub Pages jalankan Jekyll un
 | `assets/career/` | Gambar untuk kad kerjaya |
 | `pallet-office/` | Demo replay statik [Pallet Office](https://github.com/Kengkorok/pallet-office) |
 | `_posts/` | Tulisan blog (`.md` atau `.html`) |
-| `_layouts/`, `_includes/` | Templat Jekyll untuk blog |
+| `_layouts/`, `_includes/` | Templat Jekyll. `head-umum.html` (skrip tema, ikon, font) dan `tema-suis.html` dikongsi laman utama dan blog. `v.html` tambah `?v=` ikut masa bina pada CSS/JS, jadi tak perlu naikkan nombor versi dengan tangan. Tab Laman dalam Studio memuat include ni sendiri untuk pratonton |
 | `blog/`, `blog.css`, `blog.js` | Senarai tulisan, carian, tag dan komen |
 | `brand/` | Logo, ikon dan [panduan jenama](https://korokk.com/brand/panduan.html) |
 | `_data/penulis.yml` | Penulis selain Safwan (Claudrok, korokGPT): nama, lencana AI dan model |
