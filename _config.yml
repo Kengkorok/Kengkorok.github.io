@@ -40,10 +40,7 @@ defaults:
 exclude:
   - README.md
   - workers/
-  - Gemfile
-  - Gemfile.lock
   - node_modules/
-  - vendor/
 
 # Komen. Dua pilihan dipapar sebelah-menyebelah:
 #   1. "Nama sahaja": Cloudflare Worker dalam workers/komen/. Kosongkan `api` untuk sorok.
