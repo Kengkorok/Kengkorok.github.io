@@ -7,7 +7,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <script>(function(r){r.classList.add('js');var t;try{t=localStorage.getItem('tema')}catch(e){}r.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')})(document.documentElement);</script>
+  {% include head-umum.html %}
   <title>{{ l.meta.title | escape }}</title>
   <meta name="description" content="{{ l.meta.description | escape }}">
   <link rel="canonical" href="https://korokk.com/">
@@ -21,12 +21,6 @@
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="ms_MY">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="theme-color" content="#F1EBE0" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#17120F" media="(prefers-color-scheme: dark)">
-  <link rel="icon" href="/favicon.ico" sizes="48x48">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="manifest" href="/site.webmanifest">
   <link rel="alternate" type="application/atom+xml" title="Mohd Safwan Abd Rahman" href="https://korokk.com/feed.xml">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@graph":[
@@ -38,8 +32,6 @@
     {"@type":"WebSite","@id":"https://korokk.com/#website","url":"https://korokk.com/","name":"Mohd Safwan Abd Rahman","inLanguage":"ms","publisher":{"@id":"https://korokk.com/#person"}}
   ]}
   </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&family=Host+Grotesk:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css{% include v.html %}">
 </head>
@@ -55,7 +47,7 @@
     {%- endif %}
     <div class="nav__aksi">
       <a class="nav__blog mono" href="blog/">{{ l.nav.blog | escape }}</a>
-      <button type="button" class="tema" role="switch" aria-checked="false" aria-label="Mod gelap" title="Tukar tema"><span class="tema__tombol"><svg class="tema__matahari" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg><svg class="tema__bulan" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></span></button>
+      {% include tema-suis.html %}
     </div>
     <a class="btn btn--ink nav__cta" href="{{ l.nav.cta.link | escape }}">{{ l.nav.cta.teks | escape }}{% if l.nav.cta.arw and l.nav.cta.arw != "" %} <span class="arw">{{ l.nav.cta.arw }}</span>{% endif %}</a>
   </header>
