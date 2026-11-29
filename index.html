@@ -41,7 +41,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&family=Host+Grotesk:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=8">
+  <link rel="stylesheet" href="styles.css{% include v.html %}">
 </head>
 <body>
   <header class="nav wrap">
@@ -169,6 +169,6 @@
   </footer>
 
   <div class="cursor" aria-hidden="true"><svg viewBox="0 0 512 512"><rect class="cursor__kotak" width="512" height="512" rx="112"/><path class="cursor__simbol" transform="translate(87.04 87.04) scale(1.32)" fill-rule="evenodd" d="M44 244 V124 A104 104 0 0 1 128 21.94 A104 104 0 0 1 212 124 V244 Z M64 128 L104 128 L144 168 L104 208 L64 208 L104 168 Z M152 176 H192 V208 H152 Z"/></svg></div>
-  <script src="main.js?v=4" defer></script>
+  <script src="main.js{% include v.html %}" defer></script>
 </body>
 </html>

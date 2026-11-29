@@ -13,8 +13,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>(function(r){r.classList.add('js');var t;try{t=localStorage.getItem('tema')}catch(e){}r.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')})(document.documentElement);</script>
-<title>{{ tajuk }}</title>
-<meta name="description" content="{{ ringkas }}">
+<title>{{ tajuk | escape }}</title>
+<meta name="description" content="{{ ringkas | escape }}">
 <link rel="canonical" href="{{ page.url | absolute_url }}">
 {%- if page.noindex %}
 <meta name="robots" content="noindex">
@@ -22,8 +22,8 @@
 <meta name="author" content="Mohd Safwan Abd Rahman">
 <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
 <meta property="og:url" content="{{ page.url | absolute_url }}">
-<meta property="og:title" content="{{ page.title | default: site.title }}">
-<meta property="og:description" content="{{ ringkas }}">
+<meta property="og:title" content="{{ page.title | default: site.title | escape }}">
+<meta property="og:description" content="{{ ringkas | escape }}">
 <meta property="og:image" content="{{ imej }}">
 <meta property="og:locale" content="ms_MY">
 <meta name="twitter:card" content="summary_large_image">
@@ -46,5 +46,5 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&family=Host+Grotesk:wght@400;500&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,14,400..600;1,14,400..600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{{ '/styles.css?v=8' | relative_url }}">
-<link rel="stylesheet" href="{{ '/blog.css?v=12' | relative_url }}">
+<link rel="stylesheet" href="{{ '/styles.css' | relative_url }}{% include v.html %}">
+<link rel="stylesheet" href="{{ '/blog.css' | relative_url }}{% include v.html %}">

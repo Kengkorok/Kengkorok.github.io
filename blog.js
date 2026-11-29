@@ -212,6 +212,12 @@ const komen = document.getElementById('komen');
 if (komen) {
   const ghPanel = komen.querySelector('#panel-github');
   let giscusLoaded = false;
+  // Tema giscus ikut mod gelap/terang laman, dan bertukar bila suis tema ditekan
+  const temaGiscus = () => (document.documentElement.dataset.theme === 'dark' ? 'noborder_dark' : 'noborder_light');
+  new MutationObserver(() => {
+    ghPanel.querySelector('iframe.giscus-frame')?.contentWindow.postMessage({ giscus: { setConfig: { theme: temaGiscus() } } }, 'https://giscus.app');
+  }).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+
   const loadGiscus = () => {
     if (giscusLoaded) return;
     giscusLoaded = true;
@@ -223,7 +229,7 @@ if (komen) {
     Object.entries({
       repo: d.repo, 'repo-id': d.repoId, category: d.category, 'category-id': d.categoryId,
       mapping: 'pathname', strict: '1', 'reactions-enabled': '1', 'emit-metadata': '0',
-      'input-position': 'top', theme: 'noborder_light', lang: 'id', loading: 'lazy',
+      'input-position': 'top', theme: temaGiscus(), lang: 'id', loading: 'lazy',
     }).forEach(([k, v]) => s.setAttribute(`data-${k}`, v));
     ghPanel.querySelector('.giscus').after(s);
   };

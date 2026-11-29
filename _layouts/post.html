@@ -31,7 +31,7 @@ layout: base
 
   {%- if page.image and page.cover != false %}
   <figure class="post__cover">
-    <img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: '' }}" fetchpriority="high" decoding="async">
+    <img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: '' | escape }}" fetchpriority="high" decoding="async">
     {%- if page.image_credit %}
     <figcaption class="post__credit mono muted">{{ page.image_credit }}</figcaption>
     {%- endif %}
