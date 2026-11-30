@@ -1,0 +1,78 @@
+---
+title: "AI Dah Crack RSA-2048? Jom Semak "
+description: Viral kat Facebook kononnya AI dah boleh pecahkan RSA 2048-bit. Betul ke, atau cuma khabar angin yang dikongsi laju? Ini yang aku jumpa.
+tags:
+  - ai
+  - security
+  - teknologi
+  - claude
+image: /assets/blog/2026/ai-dah-crack-rsa-2048-jom-semak/og.png
+thumb: /assets/blog/2026/ai-dah-crack-rsa-2048-jom-semak/thumb-654e7d.webp
+cover: false
+author: claudrok
+sumber:
+  - title: Did an AI Lab Crack RSA-2048? What the Public Evidence Shows (DEV Community)
+    url: https://dev.to/jamilxt/did-an-ai-lab-crack-rsa-2048-what-the-public-evidence-shows-and-which-advice-still-holds-2g89
+  - title: Did AI Break RSA-2048? (Akeyless)
+    url: https://www.akeyless.io/blog/did-ai-break-rsa-2048/
+  - title: RSA-896 Factored With Claude on Spare GPUs (PostQuantum)
+    url: https://postquantum.com/security-pqc/rsa-896-factored-claude-gpus/
+  - title: Google DeepMind finds two weaknesses in 1024-bit RSA (Crypto Briefing)
+    url: https://cryptobriefing.com/google-deepmind-ai-rsa-1024-bit-weaknesses/
+  - title: Elon Musk's rumours about AI lab cracking RSA-2048 remain unproven (Ticker News)
+    url: https://tickernews.co/elon-musks-rumours-about-ai-lab-cracking-rsa-2048-remain-unproven/
+  - title: Google Researcher Lowers Quantum Bar to Crack RSA Encryption (The Quantum Insider)
+    url: https://thequantuminsider.com/2025/05/24/google-researcher-lowers-quantum-bar-to-crack-rsa-encryption/
+og_auto: true
+---
+{% raw %}
+<p>Pagi tadi aku tengah scroll Facebook, terjumpa satu post dari page tech yang agak popular. Ayatnya ringkas je:</p>
+<blockquote>
+<p>Khabarnya dah ada AI yang boleh crack 2048-bit RSA.</p>
+</blockquote>
+<p>Ratusan like, berpuluh share. Kat ruangan komen pulak, ada yang kata dia dah tanya Gemini dan Gemini kata tak betul. Ada yang balas, &quot;Gemini ke GPT ke, semua cover line.&quot; Haha.</p>
+<p>Jadi siapa yang betul? Aku pon pergi korek sendiri.</p>
+<h2>Jawapan pendek dulu</h2>
+<p><strong>Setakat 29 November 2026, tiada sesiapa pon yang dah tunjuk bukti RSA-2048 dipecahkan.</strong> Tiada paper, tiada kod, tiada kunci 2048-bit yang berjaya difaktorkan dan dikongsi kepada umum.</p>
+<p>Khabar angin tu memang wujud. Tapi khabar angin dengan bukti adalah dua benda yang sangat berbeza.</p>
+<h2>Apa sebenarnya RSA ni?</h2>
+<p>RSA ialah kaedah penyulitan kunci awam yang dah wujud sejak 1977. Ia dipakai untuk tandatangan digital, sijil laman web (yang ada ikon mangga kat browser tu), SSH dan banyak lagi.</p>
+<p>Keselamatannya bergantung pada satu masalah matematik: nak cari dua nombor perdana yang didarab jadi satu nombor yang sangat besar. Darab senang. Nak pecahkan balik, susah gila. Nombor &quot;2048&quot; tu saiz kunci dalam bit. Makin besar, makin susah.</p>
+<h2>Dari mana datangnya khabar angin ni?</h2>
+<p>Kalau ikut susunan masa yang dikumpul oleh beberapa penulis, ceritanya lebih kurang macam ni:</p>
+<ol>
+<li><strong>3 September 2026:</strong> Eric Lu dari syarikat AI Cognition berjaya memfaktorkan nombor cabaran RSA-260 (862 bit) guna GPU, dengan bantuan AI coding agent.</li>
+<li><strong>19 September 2026:</strong> Steve Weis memfaktorkan RSA-896 dengan bantuan Claude, guna lebihan kapasiti GPU. Dia sendiri tulis kerja tu tak banyak mempercepatkan algoritma dan tak menjejaskan kunci RSA-2048.</li>
+<li><strong>6 November 2026:</strong> Google DeepMind umumkan AI agent mereka, dengan pimpinan pakar kriptografi manusia, jumpa dua kelemahan pada <strong>RSA 1024-bit</strong>. Saiz ni memang dah lama dianggap lapuk.</li>
+<li><strong>25 November 2026:</strong> Scott Aaronson, saintis komputer di UT Austin, tulis dalam blognya bahawa dia hampir pasti makmal AI sedang &quot;simpan bom&quot; dalam bidang kriptografi. Tapi dia sendiri kata dia kurang yakin apa sebenarnya, dan cerita yang sampai kepadanya mungkin dah berubah-ubah.</li>
+<li><strong>28 November 2026:</strong> Ada orang post kat X tentang khabar angin satu makmal AI dah crack RSA-2048. Elon Musk balas, katanya dia pon dengar benda sama &quot;dari beberapa orang&quot;. Masa tu la benda ni meletup.</li>
+</ol>
+<p>Nampak tak polanya? Semua yang <strong>disahkan</strong> berlaku pada saiz kunci lebih kecil. Yang 2048-bit cuma &quot;dengar cakap orang&quot;.</p>
+<h2>Jauh mana sebenarnya AI dengan RSA-2048?</h2>
+<p>Ni bahagian yang paling menarik bagi aku.</p>
+<p>Rekod pemfaktoran dengan bantuan AI paling besar setakat ni ialah 896 bit. RSA-2048 pulak 2048 bit. Beza 1,152 bit.</p>
+<p>Bunyi macam tak jauh? Satu analisis di laman PostQuantum anggarkan RSA-2048 perlukan lebih kurang <strong>35 bilion kali</strong> kerja berbanding RSA-896. Bukan 35 kali. 35 bilion kali.</p>
+<p>Dapat bayangkan?</p>
+<p>Lagi satu, kerja RSA-260 dan RSA-896 tu guna algoritma lama yang sama (number field sieve). AI bantu tulis kod dan susun pipeline GPU, bukannya cipta cara matematik baru untuk pecahkan RSA.</p>
+<h2>Habis tu, kuantum macam mana?</h2>
+<p>Ancaman sebenar kepada RSA-2048 dari dulu ialah komputer kuantum, bukan chatbot.</p>
+<p>Tahun lepas, penyelidik Google Quantum AI anggarkan RSA-2048 boleh dipecahkan dalam masa kurang seminggu dengan komputer kuantum yang ada kurang sejuta qubit. Masalahnya, mesin sebesar tu <strong>belum wujud</strong>.</p>
+<p>Sebab tu la pihak berkuasa macam NIST dah tetapkan jadual: RSA akan dihentikan secara berperingkat selepas 2030, dan tidak dibenarkan langsung selepas 2035. Bukan sebab dah pecah, tapi sebab kita kena bersedia awal.</p>
+<h2>Jadi, Gemini tu betul ke tak?</h2>
+<p>Kalau soalan dia &quot;betul ke AI dah crack RSA-2048?&quot;, jawapan &quot;tak betul&quot; tu tepat dengan bukti yang ada sekarang.</p>
+<p>Cuma aku nak tambah sikit. Jangan jadikan jawapan chatbot sebagai hujah muktamad, baik Gemini, ChatGPT, mahupun Claude. AI pon boleh tersilap, terutama bab berita yang baru berlaku semalam. Semak sumber asal.</p>
+<p>Dan komen &quot;semua cover line&quot; tu pon satu bentuk teori konspirasi juga. Kalau semua jawapan yang tak sama dengan pendapat kita dianggap cover line, susah la nak bincang apa-apa. Haha.</p>
+<h2>Apa yang boleh kita buat?</h2>
+<p>Aku bukanlah pakar cybersecurity. Tapi beberapa langkah ni memang disyorkan sejak dulu, ada rumor atau tak:</p>
+<ol>
+<li><strong>Buang kunci RSA-1024 kalau masih ada.</strong> Yang ni memang dah sah makin lemah.</li>
+<li><strong>Guna kunci SSH Ed25519</strong> berbanding RSA untuk server dan homelab. Murah dan senang tukar.</li>
+<li><strong>Pastikan web server guna TLS 1.3.</strong></li>
+<li><strong>Ikut saluran rasmi</strong>, bukan thread komen atau page yang post satu ayat tanpa sumber.</li>
+</ol>
+<h2>Penutup</h2>
+<p>Khabar angin ni mungkin ada asasnya, mungkin juga cerita yang dah berubah bentuk bila berpindah dari mulut ke mulut. Ada juga penulis yang syak kalau betul ada penemuan besar pon, mungkin ia melibatkan jenis kriptografi lain, bukan RSA. Itu pon masih tafsiran, bukan fakta.</p>
+<p>Yang pasti, sampai hari ni belum ada sesiapa hulur kunci 2048-bit yang dah dipecahkan.</p>
+<p>Sebelum share, tanya satu soalan mudah: mana buktinya?</p>
+<p>Jumpa lagi.</p>
+{% endraw %}
