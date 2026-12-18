@@ -1,4 +1,4 @@
-/* Shop: /store/, /store/<modul>/, /store/terma/. Guna token dari styles.css */
+/* Shop: /store/, /store/<kategori>/, /store/<kategori>/<produk>/, /store/terma/. Guna token dari styles.css */
 .kedai-hero { padding-top: 32px; }
 .kedai-hero a { text-decoration: none; }
 .kedai-hero a:hover { text-decoration: underline; }
@@ -98,4 +98,46 @@
   .senarai li { font-size: 17px; }
   .faq summary { font-size: 18px; }
   .kedai-hubungi { margin-top: 88px; }
+}
+
+/* Shop umum: kategori */
+.kategori { display: grid; gap: 20px; }
+.kategori-kad {
+  display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 32px; padding: 32px;
+  background: var(--card); border-radius: var(--radius-l);
+}
+.kategori-kad__isi { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; }
+.kategori-kad__nama { font: 600 clamp(32px, 3.6vw, 48px)/1 var(--display); letter-spacing: -.04em; }
+.kategori-kad__nama a { text-decoration: none; }
+.kategori-kad__nama a:hover { color: var(--accent); }
+.kategori-kad__teks { max-width: 520px; color: var(--muted); }
+.kategori-kad__produk { align-self: stretch; margin: 8px 0 12px; }
+.kategori-kad__produk li { display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.kategori-kad__produk li:first-child { border-top: 1px solid var(--line); }
+.kategori-kad__produk li.nanti { color: var(--muted); }
+.kategori-kad .btn { text-decoration: none; }
+.kategori-kad__preview {
+  display: flex; flex-direction: column; justify-content: center; gap: 16px; min-height: 280px; padding: 28px;
+  border-radius: var(--radius-l); background: var(--ink); color: var(--bg); overflow: hidden;
+}
+.kategori-kad__preview iframe { width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 12px; }
+.kategori-kad__preview img { width: 100%; border-radius: 12px; }
+.kategori-kad__preview .muted { color: inherit; opacity: .6; }
+.kategori-kad__aliran { display: grid; gap: 10px; }
+.kategori-kad__aliran li { display: flex; align-items: baseline; gap: 14px; font: 600 clamp(26px, 2.6vw, 36px)/1.05 var(--display); letter-spacing: -.035em; }
+.kategori-kad__aliran .mono { font-size: 13px; font-weight: 400; color: var(--accent); letter-spacing: 0; }
+.kategori-kad--nanti { grid-template-columns: 1fr; background: none; border: 1px dashed var(--line); }
+.kategori-kad--nanti .kategori-kad__nama { color: var(--muted); }
+
+/* Siapa aku: perisian */
+.kedai-besar + .kedai-besar { margin-top: 20px; }
+.alat { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.alat li { padding: 6px 14px; border: 1px solid var(--line); border-radius: 999px; font-size: 15px; }
+
+@media (max-width: 1180px) {
+  .kategori-kad { grid-template-columns: 1fr; }
+}
+@media (max-width: 720px) {
+  .kategori-kad { padding: 22px; gap: 22px; }
+  .kategori-kad__preview { min-height: 0; padding: 22px; }
 }
