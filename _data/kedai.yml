@@ -62,7 +62,7 @@ tentang:
     - label: TikTok
       url: https://www.tiktok.com/@kengkorokk
     - label: YouTube
-      url: ""          # isi link channel YouTube. Kosong = disorok
+      url: https://www.youtube.com/@kengkorokk
     - label: Portfolio
       url: /
 
