@@ -1,0 +1,73 @@
+---
+layout: base
+title: Skill AI Agent
+description: Modul interaktif untuk bina skill AI agent edit video, tulis skrip dan bank idea ikut selera kau. RM50 satu modul.
+css: /store.css
+noindex: true   # buang baris ni bila Shop dilancarkan
+---
+{%- assign k = site.data.kedai.skill -%}
+<section class="kedai-hero wrap">
+  <p class="mono muted"><a href="{{ '/store/' | relative_url }}">Shop</a> / {{ k.hero.kicker | escape }}</p>
+  <h1 class="kedai-hero__title">{{ k.hero.tajuk_1 | escape }}<br><span class="soft">{{ k.hero.tajuk_2 | escape }}</span><span class="accent">.</span></h1>
+  <p class="kedai-hero__lede">{{ k.hero.lede | escape }}</p>
+  <a class="btn btn--ink kedai-hero__btn" href="#modul">{{ k.hero.butang | escape }} <span class="arw">↓</span></a>
+</section>
+
+<section class="kedai-sek wrap" id="modul" aria-labelledby="modul-title">
+  <div class="kedai-sek__head">
+    <h2 id="modul-title" class="display-2">{{ k.aliran.tajuk | escape }}</h2>
+    <p class="mono muted">{{ k.aliran.nota | escape }}</p>
+  </div>
+  <ol class="aliran">
+    {%- for m in k.modul %}
+    <li class="modul-kad{% if m.status != 'dibuka' %} modul-kad--nanti{% endif %}">
+      <p class="mono modul-kad__no">{{ m.nombor }}{% unless forloop.last %} <span aria-hidden="true">→</span>{% endunless %}</p>
+      <h3 class="modul-kad__nama">{{ m.nama | escape }}</h3>
+      <p class="modul-kad__teks">{{ m.ringkas | escape }}</p>
+      <p class="modul-kad__harga"><span class="mono muted">RM</span>{{ m.harga }}</p>
+      <div class="modul-kad__aksi">
+        {%- if m.status == 'dibuka' %}
+          {%- if m.page != "" %}<a class="pill" href="{{ m.page | relative_url }}">Butiran <span class="arw">→</span></a>{% endif %}
+          {%- if m.preview != "" %}<a class="pill" href="{{ m.preview | escape }}">Preview percuma</a>{% endif %}
+        {%- else %}
+          <span class="lab__soon">Akan datang</span>
+          <a class="pill" href="https://www.tiktok.com/@kengkorokk">Follow TikTok untuk tahu</a>
+        {%- endif %}
+      </div>
+    </li>
+    {%- endfor %}
+  </ol>
+
+  <div class="bundle">
+    <div>
+      <p class="mono muted">Jimat RM{{ k.bundle.harga_asal | minus: k.bundle.harga }}</p>
+      <h3 class="bundle__nama">{{ k.bundle.nama | escape }}</h3>
+      <p class="bundle__teks">{{ k.bundle.teks | escape }}</p>
+    </div>
+    <div class="bundle__harga">
+      <p><s class="muted">RM{{ k.bundle.harga_asal }}</s> <strong>RM{{ k.bundle.harga }}</strong></p>
+      {%- if k.bundle.beli != "" %}
+      <a class="btn btn--ink" href="{{ k.bundle.beli | escape }}">Beli bundle <span class="arw">→</span></a>
+      {%- else %}
+      <span class="lab__soon">Dibuka bila 3 modul siap</span>
+      {%- endif %}
+    </div>
+  </div>
+</section>
+
+<section class="kedai-sek wrap" aria-labelledby="cara-title">
+  <div class="kedai-sek__head">
+    <h2 id="cara-title" class="display-2">{{ k.cara.tajuk | escape }}</h2>
+  </div>
+  <ol class="cara">
+    {%- for l in k.cara.langkah %}
+    <li><span class="mono accent">{{ forloop.index | prepend: "0" }}</span><h3>{{ l.tajuk | escape }}</h3><p>{{ l.teks | escape }}</p></li>
+    {%- endfor %}
+  </ol>
+</section>
+
+{% include kedai/syarat.html %}
+
+{% include kedai/faq.html senarai=k.faq %}
+
+{% include kedai/hubungi.html %}

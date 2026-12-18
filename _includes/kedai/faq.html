@@ -1,0 +1,9 @@
+{%- comment -%} Senarai FAQ. Guna: {% include kedai/faq.html senarai=site.data.kedai.faq %} {%- endcomment -%}
+<section class="kedai-sek kedai-dua wrap" id="faq" aria-labelledby="faq-title">
+  <h2 id="faq-title" class="display-2">Soalan lazim</h2>
+  <div class="faq">
+    {%- for f in include.senarai %}
+    <details><summary>{{ f.s | escape }}</summary><p>{{ f.j | escape }}</p></details>
+    {%- endfor %}
+  </div>
+</section>
