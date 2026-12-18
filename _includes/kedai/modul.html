@@ -1,0 +1,53 @@
+{%- comment -%} Page satu modul. Guna: {% include kedai/modul.html id="edit" %}. Isi dari _data/kedai.yml {%- endcomment -%}
+{%- assign k = site.data.kedai -%}
+{%- assign m = k.modul | where: "id", include.id | first -%}
+{%- assign b = k.butiran[include.id] -%}
+<section class="kedai-hero wrap">
+  <p class="mono muted"><a href="{{ '/store/' | relative_url }}">Shop</a> / Modul {{ m.nombor }}</p>
+  <h1 class="kedai-hero__title">{{ b.tajuk_1 | escape }}<br><span class="soft">{{ b.tajuk_2 | escape }}</span><span class="accent">.</span></h1>
+  <p class="kedai-hero__lede">{{ b.lede | escape }}</p>
+  <div class="beli">
+    <p class="beli__harga"><span class="mono muted">RM</span>{{ m.harga }}</p>
+    {%- if m.beli != "" %}
+    <a class="btn btn--ink" href="{{ m.beli | escape }}">Beli {{ m.nama | escape }} <span class="arw">→</span></a>
+    {%- else %}
+    <span class="lab__soon">Dibuka tidak lama lagi</span>
+    {%- endif %}
+    {%- if m.preview != "" %}<a class="pill" href="{{ m.preview | escape }}">Preview percuma</a>{% endif %}
+  </div>
+  <p class="mono muted beli__nota">Produk digital, tiada refund. Baca <a href="{{ '/store/terma/' | relative_url }}">terma pembelian</a> sebelum bayar.</p>
+</section>
+
+<section class="kedai-sek kedai-dua wrap" aria-labelledby="dapat-title">
+  <h2 id="dapat-title" class="display-2">Apa kau dapat</h2>
+  <ul class="senarai">
+    {%- for d in b.dapat %}
+    <li>{{ d | escape }}</li>
+    {%- endfor %}
+  </ul>
+</section>
+
+<section class="kedai-sek kedai-dua wrap" aria-labelledby="soalan-title">
+  <div>
+    <h2 id="soalan-title" class="display-2">{{ b.soalan_tajuk | escape }}</h2>
+    <p class="mono muted kedai-nota">{{ b.soalan_nota | escape }}</p>
+  </div>
+  <ol class="soalan">
+    {%- for s in b.soalan %}
+    <li><span class="mono accent">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</span>{{ s | escape }}</li>
+    {%- endfor %}
+  </ol>
+</section>
+
+{% include kedai/syarat.html %}
+
+<section class="kedai-sek kedai-dua wrap" aria-labelledby="faq-title">
+  <h2 id="faq-title" class="display-2">Soalan lazim</h2>
+  <div class="faq">
+    {%- for f in k.faq %}
+    <details><summary>{{ f.s | escape }}</summary><p>{{ f.j | escape }}</p></details>
+    {%- endfor %}
+  </div>
+</section>
+
+{% include kedai/hubungi.html %}

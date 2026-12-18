@@ -1,0 +1,138 @@
+# Isi page Shop (/store/, /store/<modul>/, /store/terma/) dan kad Shop di laman utama.
+# Teks biasa. Edit di sini untuk laras bahasa; page dijana semula bila push.
+# beli: link borang Bayarcash. Kosong = butang tunjuk "Dibuka tidak lama lagi".
+# preview: link slide percuma (slide 1-3). Kosong = butang disorok.
+
+nav: Shop
+
+laman_utama:
+  label: "Shop:"
+  tajuk: Bina editor video AI kau sendiri
+  teks: Modul interaktif untuk design skill AI agent ikut selera kau. Idea, skrip dan edit video.
+  butang: Tengok modul
+
+hero:
+  kicker: Korokk Shop
+  tajuk_1: Bina editor video AI
+  tajuk_2: kau sendiri
+  lede: Aku tolong design skill AI agent ikut selera kau. Jawab beberapa soalan, copy prompt, dan agent kau belajar gaya, style dan selera kau.
+  butang: Tengok modul
+
+aliran:
+  tajuk: Satu aliran kerja, tiga modul
+  nota: Beli satu, atau ambil ketiga-tiga sebagai bundle.
+
+modul:
+  - id: idea
+    nombor: "01"
+    nama: Modul Bank Idea
+    ringkas: Agent kau kumpul, susun dan simpan idea video dalam satu laman atau dokumen bank idea.
+    harga: 50
+    status: akan-datang
+    page: ""
+    beli: ""
+    preview: ""
+  - id: skrip
+    nombor: "02"
+    nama: Modul Skrip
+    ringkas: Agent kau tulis skrip ikut nada, hook dan struktur kau sendiri, siap padan dengan visual.
+    harga: 50
+    status: akan-datang
+    page: ""
+    beli: ""
+    preview: ""
+  - id: edit
+    nombor: "03"
+    nama: Modul Edit Video
+    ringkas: Agent kau potong, letak caption, b-roll dan SFX, kemudian hasilkan draf untuk app editing kau atau terus jadi MP4.
+    harga: 50
+    status: dibuka
+    page: /store/modul-edit/
+    beli: ""
+    preview: ""
+
+bundle:
+  nama: Bundle 3-dalam-1
+  harga: 100
+  harga_asal: 150
+  teks: Ketiga-tiga modul, dari idea sampai video siap. Dibuka bila ketiga-tiga modul dah siap.
+  beli: ""
+
+cara:
+  tajuk: Macam mana ia berfungsi
+  langkah:
+    - tajuk: Beli
+      teks: Bayar guna FPX, kad, DuitNow QR, e-wallet atau SPayLater.
+    - tajuk: Buka deck
+      teks: Kau terus dapat kod akses ke deck slide interaktif modul tu.
+    - tajuk: Jawab & copy
+      teks: Klik jawapan ikut selera kau. Deck susun prompt, kau copy ke AI agent.
+    - tajuk: Dapat skill sendiri
+      teks: Agent kau bina skill yang kau boleh guna berulang kali, ikut gaya kau.
+
+syarat:
+  tajuk: Apa kau perlu ada
+  senarai:
+    - Langganan AI berbayar yang ada AI agent, contohnya Claude Pro, ChatGPT Plus, Gemini Pro atau Antigravity.
+    - AI agent yang boleh baca dan tulis fail dalam komputer kau, contohnya Claude Code, Codex atau agent lain. Chatbot dalam browser tak cukup.
+    - Komputer Windows atau Mac. Pengalaman coding tak perlu.
+  nota: Langganan AI dibayar terus kepada syarikat AI tu, bukan kepada aku.
+
+tentang:
+  tajuk: Siapa aku
+  teks: Aku Safwan (Korok), Bilal di Kuala Lumpur yang edit video TikTok dan YouTube sendiri guna AI agent. Modul ni datang dari skill yang aku guna setiap minggu, dibuang ciri peribadi supaya kau boleh bentuk ikut gaya kau.
+  link:
+    - label: TikTok
+      url: https://www.tiktok.com/@kengkorokk
+    - label: Portfolio
+      url: /
+
+faq:
+  - s: Aku tak pandai coding. Boleh ke?
+    j: Boleh. Kau cuma klik jawapan, copy prompt dan tampal ke AI agent. Setiap langkah ada contoh respon agent dan apa nak buat kalau jadi lain.
+  - s: Bila aku dapat modul?
+    j: Terus selepas bayaran berjaya. Page selepas bayar tunjuk kod akses dan link deck. Kalau tak dapat dalam 15 minit, hubungi aku melalui emel di bawah.
+  - s: Boleh refund?
+    j: Tak boleh, sebab ini produk digital yang terus dihantar. Sebab tu slide 1 hingga 3 setiap modul boleh dibuka percuma dulu sebelum beli.
+  - s: Boleh kongsi dengan kawan?
+    j: Satu pembelian untuk seorang. Kod akses terhad kepada beberapa peranti dan nama pembeli tertera pada slide.
+  - s: Ada update?
+    j: Ada. Update modul percuma, guna link yang sama, dan diumumkan dalam group pembeli.
+  - s: Kena langgan Claude ke?
+    j: Tak semestinya. Mana-mana langganan AI agent berbayar boleh, contohnya ChatGPT Plus dengan Codex atau Gemini Pro.
+
+hubungi:
+  tajuk: Hubungi
+  emel: shop@korokk.com
+  whatsapp: ""        # contoh 60123456789 (tanpa +). Kosong = disorok
+  lokasi: Kuala Lumpur, Malaysia
+  pemilik: Mohd Safwan Abd Rahman
+
+# Butiran page setiap modul (/store/modul-<id>/). Kunci ikut id modul di atas.
+butiran:
+  edit:
+    tajuk_1: Editor video AI
+    tajuk_2: ikut selera kau
+    lede: Deck slide interaktif yang interview kau tentang cara kau edit video. Hujungnya, AI agent kau ada skill edit video sendiri yang ikut gaya kau.
+    dapat:
+      - Deck slide interaktif (BM), dengan prompt berfasa yang kau copy satu per satu
+      - Setiap prompt ada contoh respon agent, langkah seterusnya dan cara atasi masalah biasa
+      - Starter skill edit video yang dah teruji, untuk agent kau ubah suai ikut jawapan kau
+      - Akses ke group Telegram pembeli dan update percuma
+    soalan_tajuk: Soalan yang deck tanya
+    soalan_nota: Setiap soalan ada pilihan "Tak pasti". Kalau kau pilih tu, agent cadangkan pilihan yang sesuai.
+    soalan:
+      - Software editing kau (Premiere Pro, CapCut Pro, DaVinci, Final Cut Pro, atau terus render tanpa app)
+      - Saiz video (16:9, 9:16, 1:1)
+      - Gaya video (talking head, vlog, motion grafik penuh, dokumentari)
+      - Brand, logo, tema dan font
+      - Bahan mentah (muka sendiri, voiceover, suara klon, rakaman skrin)
+      - Apa yang dipotong (senyap, silap cakap, rakam ulang)
+      - Caption (gaya dan bahasa)
+      - B-roll (sumber, dan apa yang kau tak nak langsung)
+      - Bunyi SFX
+      - Muzik latar
+      - Tahap grafik dan motion
+      - Panjang video dan tempo
+      - Hasil akhir (draf untuk app atau MP4 siap)
+      - Komputer kau (Windows atau Mac, ada GPU atau tidak)

@@ -1,0 +1,12 @@
+{%- assign k = site.data.kedai -%}
+<section class="kedai-sek kedai-dua wrap" aria-labelledby="syarat-title">
+  <h2 id="syarat-title" class="display-2">{{ k.syarat.tajuk | escape }}</h2>
+  <div>
+    <ul class="senarai">
+      {%- for s in k.syarat.senarai %}
+      <li>{{ s | escape }}</li>
+      {%- endfor %}
+    </ul>
+    <p class="mono muted kedai-nota">{{ k.syarat.nota | escape }}</p>
+  </div>
+</section>

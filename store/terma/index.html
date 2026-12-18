@@ -1,0 +1,54 @@
+---
+layout: base
+title: Terma pembelian
+description: Terma pembelian produk digital Korokk Shop. Penghantaran, refund, lesen penggunaan dan cara hubungi.
+css: /store.css
+noindex: true   # buang baris ni bila Shop dilancarkan
+---
+{%- assign h = site.data.kedai.hubungi -%}
+<section class="kedai-hero wrap">
+  <p class="mono muted"><a href="{{ '/store/' | relative_url }}">Shop</a> / Terma</p>
+  <h1 class="kedai-hero__title">Terma pembelian<span class="accent">.</span></h1>
+  <p class="mono muted kedai-nota">Berkuat kuasa 18 Disember 2026</p>
+</section>
+
+<section class="kedai-sek wrap terma-kedai">
+  <h2>1. Penjual</h2>
+  <p>Korokk Shop dikendalikan oleh {{ h.pemilik | escape }}, individu yang berpangkalan di {{ h.lokasi | escape }}. Hubungi: <a href="mailto:{{ h.emel | escape }}">{{ h.emel | escape }}</a>{% if h.whatsapp != "" and h.whatsapp %} atau WhatsApp <a href="https://wa.me/{{ h.whatsapp | escape }}">+{{ h.whatsapp | escape }}</a>{% endif %}.</p>
+
+  <h2>2. Produk</h2>
+  <p>Semua produk ialah produk digital: deck slide interaktif, prompt dan fail skill untuk AI agent. Tiada barang fizikal dihantar. Harga dipaparkan dalam Ringgit Malaysia (RM) dan sudah termasuk semua caj daripada pihak kami.</p>
+  <p>Produk memerlukan langganan AI agent berbayar milik pembeli sendiri (contohnya Claude Pro, ChatGPT Plus atau Gemini Pro). Langganan itu dibayar terus kepada penyedia AI tersebut dan tidak termasuk dalam harga produk.</p>
+
+  <h2>3. Bayaran</h2>
+  <p>Bayaran diproses oleh Bayarcash melalui FPX, kad, DuitNow QR, e-wallet atau SPayLater. Kami tidak menyimpan butiran kad atau akaun bank pembeli.</p>
+
+  <h2>4. Penghantaran</h2>
+  <ul>
+    <li>Akses dihantar serta-merta selepas bayaran berjaya, melalui page pengesahan yang memaparkan kod akses dan pautan deck.</li>
+    <li>Pembeli dari dalam dan luar Malaysia menerima akses dengan cara yang sama.</li>
+    <li>Jika tiada akses dalam 15 minit selepas bayaran berjaya, hubungi kami dengan nombor transaksi. Kami akan hantar akses dalam masa 1 hari bekerja.</li>
+  </ul>
+
+  <h2>5. Refund</h2>
+  <p>Tiada refund selepas bayaran berjaya, kerana produk digital dihantar serta-merta dan tidak boleh dipulangkan. Sebab itu slide 1 hingga 3 setiap modul boleh dibuka percuma sebelum membeli.</p>
+  <p>Pengecualian: jika anda dicaj dua kali untuk pembelian yang sama, atau akses tidak dapat dihantar langsung, bayaran akan dipulangkan sepenuhnya.</p>
+
+  <h2>6. Lesen penggunaan</h2>
+  <ul>
+    <li>Satu pembelian untuk kegunaan seorang. Skill yang anda bina boleh digunakan untuk kerja peribadi dan komersial anda sendiri.</li>
+    <li>Anda tidak boleh berkongsi kod akses atau pautan deck, menjual semula, atau mengedarkan kandungan modul.</li>
+    <li>Kod akses terhad kepada beberapa peranti dan boleh dibatalkan jika dikongsi.</li>
+  </ul>
+
+  <h2>7. Update</h2>
+  <p>Update kandungan modul diberi percuma kepada pembeli, melalui pautan deck yang sama, selagi modul itu masih ditawarkan.</p>
+
+  <h2>8. Had tanggungjawab</h2>
+  <p>Hasil AI agent bergantung pada perkhidmatan AI, perisian dan komputer pembeli. Kami tidak menjamin hasil tertentu, dan tidak bertanggungjawab atas caj langganan AI, kehilangan fail atau perubahan oleh penyedia AI.</p>
+
+  <h2>9. Undang-undang</h2>
+  <p>Terma ini tertakluk kepada undang-undang Malaysia. Terma boleh dikemas kini; versi semasa sentiasa di halaman ini.</p>
+</section>
+
+{% include kedai/hubungi.html %}
