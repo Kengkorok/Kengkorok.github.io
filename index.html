@@ -47,6 +47,7 @@
     {%- endif %}
     <div class="nav__aksi">
       <a class="nav__blog mono" href="blog/">{{ l.nav.blog | escape }}</a>
+      <a class="nav__blog mono" href="store/">{{ site.data.kedai.nav | escape }}</a>
       {% include tema-suis.html %}
     </div>
     <a class="btn btn--ink nav__cta" href="{{ l.nav.cta.link | escape }}">{{ l.nav.cta.teks | escape }}{% if l.nav.cta.arw and l.nav.cta.arw != "" %} <span class="arw">{{ l.nav.cta.arw }}</span>{% endif %}</a>
@@ -76,6 +77,18 @@
 {% include laman/projek.html p=p i=forloop.index0 %}
         {%- endfor %}
       </ol>
+    </section>
+
+    <section class="wrap" aria-label="Shop">
+      {%- assign kk = site.data.kedai.laman_utama %}
+      <a class="kedai-kad reveal" href="store/">
+        <div>
+          <p class="mono"><span class="accent">{{ kk.label | escape }}</span> <span class="muted">Modul AI agent</span></p>
+          <h2 class="kedai-kad__tajuk">{{ kk.tajuk | escape }}</h2>
+          <p class="kedai-kad__teks">{{ kk.teks | escape }}</p>
+        </div>
+        <span class="pill">{{ kk.butang | escape }} <span class="arw">→</span></span>
+      </a>
     </section>
 
     {%- if l.peralatan and l.peralatan != "" %}

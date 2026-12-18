@@ -1,0 +1,9 @@
+{%- assign h = site.data.kedai.hubungi -%}
+<section class="kedai-sek kedai-hubungi wrap" id="hubungi-kedai" aria-labelledby="hubungi-kedai-title">
+  <h2 id="hubungi-kedai-title" class="mono muted">{{ h.tajuk | escape }}</h2>
+  <p class="kedai-hubungi__baris">
+    <a href="mailto:{{ h.emel | escape }}">{{ h.emel | escape }}</a>
+    {%- if h.whatsapp != "" and h.whatsapp %}<a href="https://wa.me/{{ h.whatsapp | escape }}">WhatsApp +{{ h.whatsapp | escape }}</a>{% endif %}
+  </p>
+  <p class="mono muted">{{ h.pemilik | escape }} · {{ h.lokasi | escape }} · <a href="{{ '/store/terma/' | relative_url }}">Terma pembelian & refund</a></p>
+</section>
