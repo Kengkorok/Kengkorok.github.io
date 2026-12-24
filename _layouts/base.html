@@ -10,8 +10,8 @@
       <p class="nav__tag mono muted">Siang Bilal, Malam Coding</p>
     </div>
     <nav class="nav__links mono" aria-label="Utama">
+      <a href="{{ '/#video' | relative_url }}">Video</a>
       <a href="{{ '/#lab' | relative_url }}">Lab</a>
-      <a href="{{ '/#kerjaya' | relative_url }}">Kerjaya</a>
       <a href="{{ '/blog/' | relative_url }}" {% if page.url contains '/blog/' %}aria-current="page"{% endif %}>Blog</a>
       <a href="{{ '/store/' | relative_url }}" {% if page.url contains '/store/' %}aria-current="page"{% endif %}>{{ site.data.kedai.nav | escape }}</a>
       {% include tema-suis.html %}

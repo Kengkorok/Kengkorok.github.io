@@ -1,0 +1,55 @@
+---
+layout: base
+title: Mula di sini
+description: Siri video Korok disusun ikut episod. AI agent, jimat token, Linux, homelab dan Qawaid Fiqhiyyah dalam Bahasa Melayu.
+css: /mula/mula.css
+---
+{%- assign vd = site.data.video -%}
+<section class="mula-hero wrap">
+  <p class="mono muted">{{ vd.mula.kicker | escape }}</p>
+  <h1 class="mula-hero__title">{{ vd.mula.tajuk_1 | escape }}<br><span class="soft">{{ vd.mula.tajuk_2 | escape }}</span><span class="accent">.</span></h1>
+  <p class="mula-hero__lede">{{ vd.mula.lede | escape }}</p>
+  <nav class="mula-hero__nav" aria-label="Siri">
+    {%- for s in vd.siri %}
+    <a class="pill" href="#{{ s.id }}">{{ s.nama | escape }}</a>
+    {%- endfor %}
+  </nav>
+</section>
+{%- for s in vd.siri %}
+<section class="siri wrap" id="{{ s.id }}" aria-labelledby="{{ s.id }}-title">
+  <div class="siri__head">
+    <h2 id="{{ s.id }}-title">{{ s.nama | escape }}</h2>
+    <p>{{ s.teks | escape }}</p>
+  </div>
+  <ol class="siri__senarai">
+    {%- for e in s.episod %}
+    <li>
+      <a class="siri__episod" href="{{ e.url | escape }}" rel="noopener">
+        <span class="mono accent">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</span>
+        <span>{{ e.nama | escape }}</span>
+        <span class="mono muted">{% if e.url contains 'tiktok' %}TikTok{% else %}YouTube{% endif %} ↗</span>
+      </a>
+      {%- if e.arahan %}
+      <div class="siri__arahan">
+        {%- for a in e.arahan %}
+        <p>{{ a.nota | escape }}</p>
+        <div class="siri__kod"><pre tabindex="0"><code>{{ a.kod | escape }}</code></pre><button type="button" class="mono" hidden>Copy</button></div>
+        {%- endfor %}
+      </div>
+      {%- endif %}
+    </li>
+    {%- endfor %}
+  </ol>
+</section>
+{%- endfor %}
+<script>
+document.querySelectorAll('.siri__kod button').forEach((b) => {
+  if (!navigator.clipboard) return;
+  b.hidden = false;
+  b.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(b.previousElementSibling.textContent); b.textContent = 'Dah copy'; }
+    catch { b.textContent = 'Tak dapat copy'; }
+    setTimeout(() => { b.textContent = 'Copy'; }, 1800);
+  });
+});
+</script>

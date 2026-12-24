@@ -25,8 +25,8 @@
   <script type="application/ld+json">
   {"@context":"https://schema.org","@graph":[
     {"@type":"Person","@id":"https://korokk.com/#person","name":"Mohd Safwan Abd Rahman","alternateName":["Korok","Kengkorok"],"url":"https://korokk.com/",
-     "jobTitle":"Bilal","description":"Bilal Gred S1 di Masjid Talhah Bin Ubaidillah, Kuala Lumpur, yang membina website masjid, penjana jadual kuliah dan PoGo Wave Radar.",
-     "worksFor":{"@type":"Organization","name":"Majlis Agama Islam Wilayah Persekutuan","alternateName":"MAIWP","url":"https://www.maiwp.gov.my/"},
+     "jobTitle":"Bilal","description":"Bilal yang minat tech dan AI agent, dan content creator pasal AI dan isu semasa AI dalam Bahasa Melayu.",
+     "knowsAbout":["AI","AI agent","Homelab","Linux","Keselamatan digital"],
      "homeLocation":{"@type":"Place","name":"Kuala Lumpur, Malaysia"},
      "sameAs":{{ l.hubungi.sosial | where_exp: "s", "s.url contains 'http'" | map: "url" | jsonify }}},
     {"@type":"WebSite","@id":"https://korokk.com/#website","url":"https://korokk.com/","name":"Mohd Safwan Abd Rahman","inLanguage":"ms","publisher":{"@id":"https://korokk.com/#person"}}
@@ -62,6 +62,43 @@
       <p class="hero__lede">{{ l.hero.lede | escape }}</p>
     </section>
 
+    {%- assign vd = site.data.video %}
+    {%- if vd.pilihan.size > 0 %}
+    <!-- Video pilihan dari _data/video.yml -->
+    <section class="video wrap" id="video" aria-labelledby="video-title">
+      <div class="video__head">
+        <div>
+          <p class="mono accent">{{ vd.label | escape }}</p>
+          <h2 id="video-title" class="display-2">{{ vd.tajuk | escape }}</h2>
+          <p class="video__teks">{{ vd.teks | escape }}</p>
+        </div>
+        <dl class="video__angka">
+          {%- for a in vd.angka %}
+          <div><dt class="mono muted">{{ a.label | escape }}</dt><dd>{{ a.nilai | escape }}</dd></div>
+          {%- endfor %}
+        </dl>
+      </div>
+      <ul class="video__grid">
+        {%- for v in vd.pilihan %}
+        <li class="video-kad reveal">
+          <a class="video-kad__utama" href="{{ v.tiktok | escape }}" rel="noopener">
+            <img src="{{ v.gambar | escape }}" width="960" height="540" alt="" loading="lazy" decoding="async">
+            <h3>{{ v.tajuk | escape }}</h3>
+          </a>
+          <p class="mono muted">{{ v.topik | escape }} · {{ v.views | escape }} views · <a href="{{ v.youtube | escape }}" rel="noopener" aria-label="{{ v.tajuk | escape }} di YouTube">YouTube ↗</a></p>
+        </li>
+        {%- endfor %}
+      </ul>
+      <div class="video__kaki">
+        <a class="btn btn--ink" href="mula/">Baru sampai? Mula di sini <span class="arw">→</span></a>
+        {%- for c in vd.saluran %}
+        <a class="pill" href="{{ c.url | escape }}" rel="noopener">{{ c.teks | escape }} <span class="arw">↗</span></a>
+        {%- endfor %}
+        <span class="mono muted">Views TikTok setakat {{ vd.setakat | escape }}</span>
+      </div>
+    </section>
+    {%- endif %}
+
     <!-- Lab: slaid projek mendatar -->
     <section class="lab wrap" id="lab" aria-labelledby="lab-title">
       <div class="lab__head">
@@ -96,7 +133,7 @@
     <p class="terms wrap reveal">{% for b in bahagian %}{% assign ganjil = forloop.index0 | modulo: 2 %}{% if ganjil == 1 %}<strong>{{ b }}</strong>{% else %}{{ b }}{% endif %}{% endfor %}</p>
     {%- endif %}
 
-    <!-- Seksyen kad bertindan (Kerjaya dan seksyen lain dari _data/laman.yml) -->
+    <!-- Seksyen kad bertindan (Siapa aku dan seksyen lain dari _data/laman.yml) -->
     {%- for sk in l.seksyen_kad %}
     <section class="career wrap" id="{{ sk.id | escape }}" aria-labelledby="{{ sk.id | escape }}-title">
       <div class="career__head">

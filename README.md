@@ -7,7 +7,7 @@
 
 # korokk.com
 
-Laman portfolio peribadi Mohd Safwan Abd Rahman (Korok): Bilal siang, builder malam.
+Laman portfolio peribadi Mohd Safwan Abd Rahman (Korok): bilal yang minat tech dan AI agent, dan content creator pasal AI.
 
 **Live:** https://korokk.com/ (repo `Kengkorok.github.io`)
 
@@ -15,19 +15,20 @@ Laman portfolio peribadi Mohd Safwan Abd Rahman (Korok): Bilal siang, builder ma
 
 ## Isi kandungan
 
+- **Video**: video pilihan dan angka saluran dari `_data/video.yml`
+- **[Mula di sini](https://korokk.com/mula/)**: siri video ikut episod, dari fail yang sama
 - **Lab**: slaid projek dengan video pratonton
-  - Website Masjid Talhah (akan dilancarkan)
   - [Pallet Office](https://korokk.com/pallet-office/): session Claude Code sebagai Pokémon
   - [PoGo Wave Radar](https://korokk.com/pogo-wave-radar/)
   - [Jadual Kuliah Generator](https://github.com/Kengkorok/jadual-kuliah-generator)
   - [Servis Tracker](https://korokk.com/Auto-Services-Tracker/)
-- **Kerjaya**: Masjid Talhah, Masjid Abdul Rahman Bin Auf, DevOps dan Homelab. Kursor jadi ikon korokk berpusing (tetikus sahaja)
+- **Siapa aku**: Content creator, Bilal, DevOps dan Homelab. Kursor jadi ikon korokk berpusing (tetikus sahaja)
 - **Tulisan terkini**: post yang dipin (`pin: true`) di atas dengan label "Pilihan", kemudian post terbaru sehingga cukup 3
 - **[Blog](https://korokk.com/blog/)**:
   - Senarai dengan post terbaru sebagai kad besar, ringkasan, thumbnail, tapis tag dan carian (`blog/search.json`)
   - Halaman post: senarai kandungan dari subtajuk (skrin lebar, minimum 3 subtajuk), klik gambar untuk zoom, kotak sumber, kotak penulis, butang kongsi (Salin pautan, WhatsApp, Threads), 3 tulisan berkaitan ikut tag dan komen
   - RSS (Atom) di [`/feed.xml`](https://korokk.com/feed.xml)
-- **Hubungi**: GitHub, Threads, TikTok dan Ko-fi
+- **Hubungi**: GitHub, Threads, YouTube, TikTok dan Ko-fi
 - **Mod gelap**: suis matahari/bulan di nav laman utama dan blog. Ikut tetapan peranti selagi pelawat belum pilih sendiri, dan pilihan diingat (`localStorage`)
 
 ## Teknologi
