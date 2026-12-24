@@ -1,0 +1,27 @@
+/* Mula di sini (/mula/). Guna token dari styles.css */
+.mula-hero { padding-top: 32px; }
+.mula-hero__title { margin: 20px 0 0 -.04em; font: 600 clamp(48px, 8.6vw, 128px)/.9 var(--display); letter-spacing: -.055em; }
+.mula-hero__title .soft { color: var(--muted); }
+.mula-hero__lede { max-width: 680px; margin-top: 36px; font-size: 24px; line-height: 1.35; }
+.mula-hero__nav { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 36px; }
+.siri { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 48px; padding-top: 112px; scroll-margin-top: -72px; }
+.siri__head h2 { font: 600 36px/1.05 var(--display); letter-spacing: -.035em; text-wrap: balance; }
+.siri__head p { margin-top: 14px; color: var(--muted); }
+.siri__senarai { min-width: 0; border-top: 1px solid var(--ink); }
+.siri__senarai li { border-bottom: 1px solid var(--line); }
+.siri__episod { display: grid; grid-template-columns: 32px minmax(0, 1fr) auto; gap: 16px; align-items: baseline; padding: 18px 0; font: 500 20px/1.3 var(--display); letter-spacing: -.02em; text-decoration: none; }
+.siri__episod:hover { color: var(--accent); }
+.siri__arahan { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; padding: 0 0 22px 48px; font-size: 15px; color: var(--muted); }
+.siri__kod { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 8px; padding: 14px 16px; border-radius: 12px; background: var(--card); color: var(--ink); }
+.siri__kod pre { flex: 1; min-width: 0; margin: 0; overflow-x: auto; font: 13px/1.6 var(--mono); }
+.siri__kod button { flex: none; padding: 5px 10px; border: 1px solid var(--muted); border-radius: 999px; background: none; color: inherit; cursor: pointer; }
+.siri__kod button[hidden] { display: none; }
+@media (max-width: 720px) {
+  .mula-hero { padding-top: 18px; }
+  .mula-hero__lede { font-size: 18px; margin-top: 24px; }
+  .siri { grid-template-columns: minmax(0, 1fr); gap: 24px; padding-top: 72px; scroll-margin-top: -40px; }
+  .siri__head h2 { font-size: 30px; }
+  .siri__episod { font-size: 18px; gap: 10px; grid-template-columns: 26px minmax(0, 1fr) auto; }
+  .siri__arahan { padding-left: 0; }
+}
+.siri__kod code { font: inherit; }

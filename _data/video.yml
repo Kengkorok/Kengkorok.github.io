@@ -1,0 +1,147 @@
+# Video dan siri Korok. Dipakai oleh laman utama (seksyen Video) dan /mula/.
+# Fail ni berasingan daripada laman.yml supaya tab Laman dalam Studio tak buang isinya masa Terbit.
+# Angka views ialah views TikTok; kemas kini `setakat` sekali bila angka ditukar.
+setakat: 24 Dis 2026
+
+label: "Video:"
+tajuk: AI, dalam bahasa yang mudah faham
+teks: Aku ulas berita AI, uji AI agent dan tunjuk cara guna tech tanpa istilah yang memeningkan.
+angka:
+  - nilai: 10k+
+    label: followers TikTok
+  - nilai: 1 juta+
+    label: views TikTok setahun
+  - nilai: 2.7k
+    label: subscribers YouTube
+
+saluran:
+  - teks: TikTok
+    url: https://www.tiktok.com/@kengkorokk
+  - teks: YouTube
+    url: https://www.youtube.com/@kengkorokk
+
+pilihan:
+  - tajuk: Bank Malaysia bagi amaran pasal AI agent
+    topik: Isu semasa
+    views: 279k
+    gambar: assets/video/amaran-bank-ai-agent.webp
+    tiktok: https://www.tiktok.com/@kengkorokk/video/7719701035354262836
+    youtube: https://www.youtube.com/watch?v=vxFWGv-uxJQ
+  - tajuk: "5 level pengguna AI: kau kat level mana?"
+    topik: Asas AI
+    views: 53k
+    gambar: assets/video/5-level-pengguna-ai.webp
+    tiktok: https://www.tiktok.com/@kengkorokk/video/7712835973440195861
+    youtube: https://www.youtube.com/watch?v=MNmby7Aj3j8
+  - tajuk: Vibe coding je? Rumah kau tengah terbakar
+    topik: AI coding
+    views: 53k
+    gambar: assets/video/vibe-coding.webp
+    tiktok: https://www.tiktok.com/@kengkorokk/video/7713024830336961800
+    youtube: https://www.youtube.com/watch?v=Mq8ckie02QM
+  - tajuk: WhatsApp guna AI kesan scammer. Dia baca mesej kita ke?
+    topik: Isu semasa
+    views: 52k
+    gambar: assets/video/whatsapp-scam-alert.webp
+    tiktok: https://www.tiktok.com/@kengkorokk/video/7720071853569625396
+    youtube: https://www.youtube.com/watch?v=2-2cE5Z1lXM
+  - tajuk: Macam mana nak tahu kod yang AI tulis tu betul?
+    topik: AI coding
+    views: 24k
+    gambar: assets/video/kod-ai-betul.webp
+    tiktok: https://www.tiktok.com/@kengkorokk/video/7716734712240262401
+    youtube: https://www.youtube.com/watch?v=7Gy9qznAKYc
+  - tajuk: Install Ubuntu Server kat PC lama
+    topik: Homelab
+    views: 112k
+    gambar: assets/video/install-ubuntu-server.webp
+    tiktok: https://www.tiktok.com/@kengkorokk/video/7711169466612059412
+    youtube: https://www.youtube.com/watch?v=GxHrZ7MIJIs
+
+mula:
+  kicker: Mula di sini
+  tajuk_1: Baru sampai?
+  tajuk_2: Pilih satu siri
+  lede: Semua siri aku disusun ikut episod. Tak perlu pandai coding, cuma ikut dari episod pertama.
+
+siri:
+  - id: jimat-token
+    nama: Jimat token AI
+    teks: Untuk kau yang selalu habis kuota ChatGPT atau Claude.
+    episod:
+      - nama: 1 sesi chat, 1 kerja
+        url: https://www.youtube.com/watch?v=JYeIAyFqtZ8
+      - nama: Pilih model ikut kerja
+        url: https://www.youtube.com/watch?v=Eej8iwGe8fs
+      - nama: Apa itu sub-agent
+        url: https://www.youtube.com/watch?v=01knmIIberY
+  - id: ai-agent-server
+    nama: "Homelab: dari SSH ke AI agent"
+    teks: Dari Git sampai AI agent jalan 24 jam dalam server sendiri. Siri ni masih berjalan.
+    episod:
+      - nama: Apa beza Git dengan GitHub
+        url: https://www.youtube.com/watch?v=nRngQBT9r5c
+      - nama: Setup GitHub dalam Ubuntu Server
+        url: https://www.youtube.com/watch?v=Hudm5MXTk4s
+      - nama: Install AI agent terus dekat Ubuntu Server
+        url: https://www.youtube.com/watch?v=vaAs48s59KI
+  - id: linux
+    nama: Linux dari kosong
+    teks: Lapan episod, dari kenal Linux sampai kawal server sendiri dari sofa.
+    episod:
+      - nama: Kau dah guna Linux tiap hari, cuma tak sedar
+        url: https://www.youtube.com/watch?v=FE53RxLcH6E
+      - nama: Distro tu apa?
+        url: https://www.youtube.com/watch?v=0pq0vtafItU
+      - nama: Distro mana patut kau pilih
+        url: https://www.youtube.com/watch?v=bXwK0sBSw5c
+      - nama: Cuba Linux tanpa format Windows
+        url: https://www.youtube.com/watch?v=LAF1AmMN0Ds
+      - nama: Install Ubuntu Server kat PC lama
+        url: https://www.youtube.com/watch?v=GxHrZ7MIJIs
+        arahan:
+          - nota: Besarkan storage kalau terlepas masa install
+            kod: sudo lvextend -r -l +100%FREE /dev/ubuntu-vg/ubuntu-lv
+          - nota: "Laptop: buka fail ni supaya server tak tidur bila lid ditutup"
+            kod: |-
+              sudo mkdir -p /etc/systemd/logind.conf.d
+              sudo nano /etc/systemd/logind.conf.d/lid.conf
+          - nota: Isi fail tu dengan 3 baris ni, simpan, kemudian taip sudo reboot
+            kod: |-
+              [Login]
+              HandleLidSwitch=ignore
+              HandleLidSwitchExternalPower=ignore
+      - nama: Mana drive C? Peta folder Linux
+        url: https://www.youtube.com/watch?v=WUtRyFcumUY
+      - nama: 10 command terminal asas
+        url: https://www.youtube.com/watch?v=fkvvzmjg5gw
+      - nama: Kawal server dari sofa guna SSH
+        url: https://www.youtube.com/watch?v=PHV61K9dWgg
+        arahan:
+          - nota: Isi fail .ssh\config dalam Windows. Tukar IP dan username ikut server kau, kemudian cuma taip ssh server
+            kod: |-
+              Host server
+                  HostName 192.168.0.50
+                  User adham
+  - id: vaultwarden
+    nama: Simpan password dalam server sendiri
+    teks: Guna Vaultwarden, dari sebab sampai backup.
+    episod:
+      - nama: Kau simpan password kat mana?
+        url: https://www.tiktok.com/@kengkorokk/video/7707238580556516628
+      - nama: Aku simpan dalam server sendiri
+        url: https://www.tiktok.com/@kengkorokk/video/7707837390903168277
+      - nama: Kalau tak ingat password, macam mana nak login?
+        url: https://www.tiktok.com/@kengkorokk/video/7707934332807023892
+      - nama: Setup dengan Docker dan HTTPS percuma
+        url: https://www.youtube.com/watch?v=HRXfbG67xyo
+      - nama: Backup dan restore
+        url: https://www.youtube.com/watch?v=WNNo2D6e3B8
+  - id: qawaid
+    nama: Qawaid Fiqhiyyah
+    teks: Kaedah fiqh dalam situasi harian. Aku graduan Pengajian Islam, dan siri ni perkongsian ilmu, bukan fatwa.
+    episod:
+      - nama: "Episod 1 hingga 3: masalah fiqh, yakin vs syak, kitab syair"
+        url: https://www.youtube.com/watch?v=SMN3tJhpgPg
+      - nama: "Episod 4 hingga 7: niat, tidur berpahala, cara dan tujuan"
+        url: https://www.youtube.com/watch?v=G7chObzNnrM

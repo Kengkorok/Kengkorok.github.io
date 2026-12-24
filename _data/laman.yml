@@ -1,45 +1,31 @@
 # Isi laman utama (index.html). Disunting melalui tab "Laman" dalam Studio.
 # Teks biasa sahaja; baris baru dalam teks berbilang baris jadi <br>. **tebal** dalam "peralatan" jadi huruf tebal.
 meta:
-  title: Mohd Safwan Abd Rahman | Siang Bilal, malam coding
-  description: "Portfolio Mohd Safwan Abd Rahman (Korok): Bilal Gred S1 di Masjid Talhah Bin Ubaidillah yang membina website masjid, penjana jadual kuliah dan PoGo Wave Radar."
-  og_title: Korokk.com | Mohd Safwan Abd Rahman | Siang bilal, malam Coding
-  og_description: Website masjid, penjana jadual kuliah, PoGo Wave Radar dan homelab sendiri.
+  title: Mohd Safwan Abd Rahman | Siang bilal, malam coding
+  description: "Mohd Safwan Abd Rahman (Korok), bilal yang minat tech dan AI agent. Content creator pasal AI dan isu semasa AI dalam Bahasa Melayu."
+  og_title: Korokk.com | Siang bilal, malam coding
+  og_description: Bilal yang minat tech dan AI agent. Content pasal AI dan isu semasa AI, dalam bahasa yang mudah faham.
 nav:
   tag: Siang Bilal, Malam Coding
   meta: ""
   blog: Blog
   cta:
-    teks: Tengok projek
-    link: "#lab"
+    teks: Tengok video
+    link: "#video"
     arw: ↓
 status:
-  label: Sedang membangunkan
-  teks: Website Masjid Talhah
+  label: ""
+  teks: ""
 hero:
   tajuk_1: Siang bilal,
   tajuk_2: malam coding
-  lede: Bilal Masjid Talhah Bin Ubaidillah
+  lede: Aku Korok, bilal yang minat tech dan AI agent. Aku buat content pasal AI dan isu semasa AI, dalam bahasa yang mudah faham.
 lab:
   label: "Lab:"
-  tajuk: Apa yang saya bina
+  tajuk: Apa yang aku bina
   projek:
-    - nama: Laman Rasmi Masjid Talhah
-      ringkasan: "Laman rasmi masjid: waktu solat, pengurusan kempen, jadual kuliah bulanan, galeri dan sumbangan. Next.js, Sanity dan Supabase."
-      warna: mint
-      link: ""
-      badge: Preview · dalam proses
-      segera: Tergendala
-      media:
-        jenis: video
-        bar: masjid talhah · preview
-        video: assets/lab/masjid.mp4
-        video_phone: assets/lab/masjid-mobile.mp4
-        poster: assets/lab/masjid-poster.jpg
-        alt: "Website Masjid Talhah: halaman utama dengan waktu solat, kuliah terdekat dan ruang sumbangan, kemudian jadual kuliah bulanan"
-      links: []
     - nama: Pallet Office
-      ringkasan: "Pejabat pixel di mana setiap sesi Claude Code jadi Pokémon: kerja di meja, subagent lain membantu, dan lari ke Pokémon Center bila arahan saya seterusnya diperlukan."
+      ringkasan: "Pejabat pixel di mana setiap sesi Claude Code jadi Pokémon: kerja di meja, subagent lain membantu, dan lari ke Pokémon Center bila arahan aku seterusnya diperlukan."
       warna: lilac
       link: pallet-office/
       badge: ""
@@ -110,41 +96,41 @@ lab:
           url: /Auto-Services-Tracker/
 peralatan: "Daily tools: **Linux**, **Docker** dan **CasaOS** di Homelab, **Next.js** dan **JavaScript** biasa untuk web, **Python** untuk kerja remeh dan **Claude Code, Codex ChatGPT** dan **Hermes** sebagai rakan kerja yang setia."
 seksyen_kad:
-  - id: kerjaya
-    tajuk: Kerjaya
+  - id: tentang
+    tajuk: Siapa aku
     nota: |-
-      2019 – 2026
-      7 tahun dengan MAIWP
+      Bilal, content creator
+      dan kaki homelab
     kad:
-      - kicker: Dis 2024 – Kini · Bukit Jalil
+      - kicker: TikTok dan YouTube · @kengkorokk
         live: true
-        tajuk: Masjid Talhah
-        peranan: "Jawatankuasa Penerangan, ICT dan Multimedia "
-        huraian: Menyelia tugasan bilal, membantu pentadbiran masjid, menyediakan laporan aktiviti dan program, mengurus media sosial dan mendesain jadual kuliah bulanan.
+        tajuk: Content creator
+        peranan: AI, AI agent dan isu semasa
+        huraian: Aku ulas berita AI, uji AI agent dan terangkan kesannya kepada kita. Aku edit video pun dengan bantuan AI agent yang aku bina sendiri.
         chips:
-          - ICT & Multimedia
-          - Jadual kuliah
-          - Laman masjid
+          - Berita AI
+          - AI agent
+          - Keselamatan digital
         warna: green
         visual:
           jenis: gambar
           gambar:
-            - src: assets/career/jadual-talhah.jpg
-              w: 991
-              h: 702
-            - src: assets/lab/masjid-home.jpg
-              w: 1280
-              h: 720
-      - kicker: Jul 2019 – Dis 2024 · Jalan Puchong
+            - src: assets/video/amaran-bank-ai-agent.webp
+              w: 960
+              h: 540
+            - src: assets/video/kod-ai-betul.webp
+              w: 960
+              h: 540
+      - kicker: 2019 – Kini · Kuala Lumpur
         live: false
-        tajuk: Masjid Abdul Rahman Bin Auf
-        peranan: Jawatankuasa Belia dan Sukan
-        huraian: Penempatan masjid pertama. Merekod dan mengurus dokumentasi pentadbiran masjid, mengurus media sosial dan mendesain poster program.
+        tajuk: Bilal
+        peranan: Graduan Pengajian Islam, UniSZA
+        huraian: Siang aku di masjid. Dari situ aku nampak macam mana tech dan AI boleh mudahkan kerja harian, dan kenapa AI perlu disemak bila masuk bab agama.
         chips: []
         warna: cream
         visual:
           jenis: nombor
-          nombor: 5½
+          nombor: "7"
           unit: tahun
       - kicker: 2026 · Infratify DevOps Bootcamp - Cohort 2
         live: false
@@ -184,7 +170,7 @@ seksyen_kad:
         live: false
         tajuk: Homelab
         peranan: CasaOS, Docker, Tailscale, Cloudflare Tunnel
-        huraian: Bereksperimen dengan hos media, backup gambar, automasi, password manager dan preview website masjid.
+        huraian: Bereksperimen dengan hos media, backup gambar, automasi, password manager dan AI agent sendiri.
         chips:
           - RTX 5070 Ti
           - 20+ container
@@ -217,14 +203,11 @@ seksyen_kad:
       - tarikh: Ogos 2016
         tajuk: Graduasi UniSZA
         huraian: Ijazah Sarjana Muda Pengajian Islam
-      - tarikh: 24 Jun 2019
-        tajuk: Terima tawaran MAIWP
-        huraian: Bahagian Pembangunan Sumber Manusia
 tulisan:
   tajuk: Tulisan terkini
   butang: Jom membaca
 hubungi:
-  pre: Nak sembang pasal masjid, homelab atau Pokémon?
+  pre: Nak sembang pasal AI, tech atau homelab?
   cta:
     teks: |-
       Sembang
@@ -240,6 +223,10 @@ hubungi:
       label: Threads
       nota: "@msafwanrahman"
       url: https://www.threads.com/@msafwanrahman
+    - ikon: youtube
+      label: YouTube
+      nota: "@kengkorokk"
+      url: https://www.youtube.com/@kengkorokk
     - ikon: tiktok
       label: TikTok
       nota: "@kengkorokk"
